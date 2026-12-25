@@ -1,38 +1,8 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>El Torito · Prueba de arquitectura</title>
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <main class="game-shell">
-    <canvas id="game" aria-label="Mapa prerenderizado y vista de física"></canvas>
-    <canvas id="car3d" aria-label="Carro 3D"></canvas>
-    <canvas id="occlusion" aria-hidden="true"></canvas>
-    <header class="topbar">
-      <div class="brand"><span class="brand-icon">✦</span><span>EL TORITO <small>PRUEBA TÉCNICA</small></span></div>
-      <button id="debug" class="ghost" type="button" aria-pressed="false">Ver física</button>
-    </header>
-    <div class="zoom"><button id="closer" aria-label="Acercar">+</button><button id="magnification" aria-label="Restablecer zoom">100%</button><button id="farther" aria-label="Alejar">−</button></div>
-    <section class="mission" aria-live="polite">
-      <span class="eyebrow">RECORRIDO DE PRUEBA</span>
-      <strong id="mission-title">Cruza el puente y sube la ladera</strong>
-      <p id="mission-copy">Mantén el acelerador en las cuestas y llega al mirador.</p>
-      <div class="mission-track"><div id="progress"></div></div>
-    </section>
-    <aside class="hud">
-      <div class="speed"><b id="speed">00</b><span>km/h</span></div>
-      <div class="hud-divider"></div>
-      <div class="status"><b id="surface">CAMINO</b><span id="slope">Pendiente 0°</span></div>
-    </aside>
-    <div class="help">W / ↑ acelerar · S / ↓ frenar y reversa · A D / ← → girar · Espacio freno de mano · R reiniciar</div>
-    <div class="mobile-controls" aria-label="Controles táctiles">
-      <div class="steer"><button data-key="left" aria-label="Girar a la izquierda">◀</button><button data-key="right" aria-label="Girar a la derecha">▶</button></div>
-      <div class="pedals"><button data-key="brake" aria-label="Frenar y retroceder">FRENO</button><button data-key="gas" aria-label="Acelerar">ACELERAR</button></div>
-    </div>
-  </main>
-  <script type="module" src="game.js"></script>
-</body>
+<meta charset="utf-8">
+<title>Monita Valley</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0;url=./public/">
+<a href="./public/">Jugar Monita Valley</a>
 </html>

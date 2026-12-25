@@ -76,7 +76,7 @@ const js=`(async()=>{
  ${src('finca/recorrido.js')}
 })().catch(e=>{document.querySelector('#load').textContent='No se pudo cargar el mapa · '+e.message;console.error(e)})`;
 new Script(js);
-const html=read('index.html').replace(/<title>.*<\/title>/,'<title>Monita Valley</title>').replaceAll('física','terreno')
+const html=read('finca/plantilla.html').replace(/<title>.*<\/title>/,'<title>Monita Valley</title>').replaceAll('física','terreno')
  .replace(/<div class="brand">.*<\/div>/,'<div class="brand">Monita Valley</div><button class="ghost" id="home">Menú</button>')
  .replace('<link rel="stylesheet" href="styles.css" />','<style>'+read('styles.css')+`
  #overview{margin-right:8px}.topbar{align-items:center}.brand{font-size:14px}
@@ -94,6 +94,8 @@ const html=read('index.html').replace(/<title>.*<\/title>/,'<title>Monita Valley
  .replace('<script type="module" src="game.js"></script>',()=>'<div id="load">Preparando el mapa…</div><script>'+js+'</script>');
 const target=out+(web?'/index.html':'/finca.html');
 if(web){
+ if(!html.includes('<title>Monita Valley</title>')||!html.includes('id="play"')||html.includes('PRUEBA TÉCNICA'))throw Error('Entrada web incorrecta');
+ writeFileSync(out+'/_redirects','/public/ / 302\n/public / 302\n');
  if(Buffer.byteLength(html)>25*1024*1024)throw Error('HTML demasiado grande');
  writeFileSync(out+'/_headers','/*\n  X-Robots-Tag: noindex, nofollow\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n');
  writeFileSync(out+'/404.html','<!doctype html><html lang="es"><meta charset="utf-8"><title>Monita Valley</title><a href="/">Volver a Monita Valley</a></html>');
