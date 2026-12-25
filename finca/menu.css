@@ -1,0 +1,18 @@
+#home{margin-left:auto;margin-right:8px}
+@media(max-width:560px){.brand{display:none}#home{margin-left:0}#overview{margin-left:auto}}
+.opening .game-shell>:not(canvas,#opening,dialog){display:none!important}
+#opening{position:absolute;inset:0;background:linear-gradient(90deg,#102e2be0,#10353370 31%,transparent 64%),linear-gradient(0deg,#102f2338,transparent 30%);color:#fff6d7}
+.welcome{position:absolute;left:8%;top:49%;transform:translateY(-50%);text-align:center}
+.welcome h1{font:bold min(8.8vw,14vh) Georgia,serif;letter-spacing:-.07em;line-height:.85;margin:0 0 6vh;text-shadow:0 .047em #15332f,0 6px 24px #0b241f55;transform:rotate(-5deg)}
+.welcome em{display:block;color:#ffcf79;font-size:1.1em;letter-spacing:-.06em;margin-left:.38em}
+.welcome nav{display:grid;gap:10px;width:clamp(196px,18vw,300px);margin:auto}
+.welcome button{display:flex;align-items:center;gap:15px;font:700 clamp(16px,1.4vw,21px) system-ui;border:1px solid #fff7d552;border-radius:17px;color:#fff6d7;background:#10352feb;padding:0 14%;height:clamp(44px,7.5vh,68px);cursor:pointer;transition:transform .18s,filter .18s;box-shadow:0 4px 0 #09261e80}
+.welcome button:hover,.welcome button:focus-visible{transform:translateX(5px);filter:brightness(1.16)}
+.welcome svg{width:1.25em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-width:2}
+#play{color:#18372a;background:#ffce76;border-color:#ffe4ac;box-shadow:0 4px #b77b36}
+#guide{color:#fff7df;background:#153a32;border:1px solid #eedfa185;border-radius:24px;padding:24px;width:min(410px,94vw);max-height:90dvh;font-size:14px}
+#guide h2,#guide p{margin:0}#guide h3{color:#ffd385;margin-bottom:4px}#guide button{margin-top:18px}#guide::backdrop{background:#09252099;backdrop-filter:blur(5px)}
+@media(max-aspect-ratio:4/5){#opening{background:linear-gradient(#14332d66,transparent 48%,#112d2988)}.welcome{inset:9% 0 6%;display:flex;flex-direction:column;justify-content:space-between;transform:none}.welcome h1{font-size:min(19vw,11vh)}.welcome nav{margin:0 auto;gap:8px}.welcome button{height:6.4vh}}
+@media(max-height:420px){.welcome nav{gap:6px}.welcome button{height:37px}.welcome h1{margin-bottom:5vh}}
+.mobile-controls [data-key=hand]{background:#735032}
+@media(max-width:430px){.mobile-controls{gap:4px}.mobile-controls .pedals,.mobile-controls .steer{gap:4px}.mobile-controls button{min-width:0;padding:0 9px}.mobile-controls .steer button{width:13vw}.mobile-controls .pedals button{padding:0 1.8vw;font-size:clamp(9px,2.65vw,11px)}}

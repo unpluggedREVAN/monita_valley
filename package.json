@@ -1,0 +1,12 @@
+{
+  "name": "monita-valley",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node finca/armar.js --pages",
+    "build:pages": "node finca/armar.js --pages",
+    "build:offline": "node finca/armar.js",
+    "test": "node finca/armar.js && node finca/verificar.js && node finca/probar-derrape.js && node finca/probar-retos.js",
+    "test:pages": "node finca/probar-pages.cjs"
+  }
+}
