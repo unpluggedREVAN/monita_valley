@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/public/
+/public/*
+!/public/index.html
+!/public/404.html
+!/public/_headers
+!/public/assets/
+/public/assets/*
+!/public/assets/juego.jpg
+!/public/assets/tiles-*.jpg
+!/public/assets/audio-*.mp3
+!/public/assets/campo.bin
+!/public/assets/profundidad.bin
